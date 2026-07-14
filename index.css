@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  overflow-x: hidden;
+}
+
+#fon {
+  z-index: 2;
+}
+
+#Add {
+  background: linear-gradient(to right, #3b82f6, #ec4899);
+}
+
+.TEXT {
+  position: relative;
+  left: 800px;
+}
+
+.phone3 {
+  position: relative;
+  left: 900px;
+}
+
+.i {
+  position: relative;
+  right: 2000px;
+}
+
+.a{
+  position: relative;
+  left: 1000px;
+}
